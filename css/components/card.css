@@ -1,0 +1,93 @@
+/* ===========================================
+   card.css — Cartes des véhicules
+   IMAGES : images/car1.jpg, car2.jpg, car3.jpg
+=========================================== */
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 1rem;
+}
+
+/* Carte individuelle */
+.card {
+  flex: 1;
+  min-width: 200px;
+  background-color: var(--white);
+  border-radius: 2px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  border: 1px solid #eee;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 32px rgba(0,0,0,0.13);
+}
+
+/* Image de la voiture */
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Badge "Nouveau" / "Vendu" */
+.card-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: var(--gold);
+  color: var(--white);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 2px;
+}
+
+.card-badge--sold {
+  background-color: #555;
+}
+
+/* Corps de la carte */
+.card-body {
+  padding: 20px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card-body h3 {
+  font-size: 1.1rem;
+  color: var(--black);
+  margin: 0;
+}
+
+.card-specs {
+  font-size: 0.82rem;
+  color: #888;
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+
+.card-price {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.5rem;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+  margin: 4px 0 8px;
+}
+
+/* Responsive : une colonne sur mobile */
+@media (max-width: 600px) {
+  .cards {
+    flex-direction: column;
+  }
+}

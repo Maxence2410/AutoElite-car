@@ -1,0 +1,110 @@
+
+
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap");
+
+
+:root {
+  --gold:       #B8860B;
+  --gold-light: #d4a020;
+  --black:      #1a1a1a;
+  --dark:       #111111;
+  --gray:       #f5f5f0;
+  --text:       #333333;
+  --white:      #ffffff;
+}
+
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 17px;
+  font-weight: 300;
+  color: var(--text);
+  background-color: var(--gray);
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.04em;
+  color: var(--black);
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  color: var(--text);
+}
+
+a {
+  text-decoration: none;
+  color: var(--gold);
+}
+
+strong {
+  font-weight: 500;
+}
+
+
+.services-grid {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.service-item {
+  flex: 1;
+  min-width: 180px;
+  padding: 20px;
+  border-top: 3px solid var(--gold);
+  background: var(--white);
+  border-radius: 4px;
+}
+
+.service-item h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: var(--black);
+}
+
+.service-item p {
+  font-size: 0.88rem;
+  color: #666;
+  margin: 0;
+}
+
+.service-icon {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+
+.team-text {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.section-subtitle {
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
